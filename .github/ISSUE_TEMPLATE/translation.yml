@@ -1,0 +1,25 @@
+name: 英文版认领
+description: 公开认领一篇稿件的英文翻译或校对
+labels:
+  - translation
+body:
+  - type: input
+    id: source
+    attributes:
+      label: 对应的内容 issue 或仓库路径
+    validations:
+      required: true
+  - type: input
+    id: claimant
+    attributes:
+      label: 认领人
+      description: 填公开署名
+    validations:
+      required: true
+  - type: input
+    id: due-date
+    attributes:
+      label: 预计完成日期
+      placeholder: YYYY-MM-DD
+    validations:
+      required: true
