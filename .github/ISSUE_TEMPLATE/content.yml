@@ -1,0 +1,62 @@
+name: 新内容立项
+description: 提交内容选题和发布计划
+labels:
+  - content
+body:
+  - type: input
+    id: content-title
+    attributes:
+      label: 内容标题
+    validations:
+      required: true
+  - type: dropdown
+    id: type
+    attributes:
+      label: 类型
+      options:
+        - Announcement
+        - Blog
+    validations:
+      required: true
+  - type: input
+    id: authors
+    attributes:
+      label: 作者
+      description: 填公开署名或团队名
+    validations:
+      required: true
+  - type: input
+    id: publish-date
+    attributes:
+      label: 计划发布日期
+      placeholder: YYYY-MM-DD
+    validations:
+      required: true
+  - type: checkboxes
+    id: channels
+    attributes:
+      label: 计划发布渠道
+      options:
+        - label: 官网中文页
+        - label: 官网英文页
+        - label: 微信公众号
+        - label: 视频号
+        - label: B 站
+        - label: YouTube
+        - label: LinkedIn
+        - label: X
+        - label: Facebook
+        - label: GitHub
+  - type: dropdown
+    id: english-edition
+    attributes:
+      label: 需要英文版吗
+      options:
+        - 需要
+        - 暂不需要
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: 备注
